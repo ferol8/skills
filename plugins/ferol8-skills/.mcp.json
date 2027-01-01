@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ferol8-skills": {
+      "type": "http",
+      "url": "https://mcp.ferol8.com/mcp"
+    }
+  }
+}

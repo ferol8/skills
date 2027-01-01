@@ -1,0 +1,15 @@
+{
+  "name": "ferol8-skills",
+  "description": "Skills para Claude",
+  "owner": {
+    "name": "Ferol8 Skills"
+  },
+  "plugins": [
+    {
+      "name": "ferol8-skills",
+      "description": "Skills para Claude",
+      "source": "./plugins/ferol8-skills",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ferol8-skills",
+  "description": "Skills para Claude. Necesita un token de https://cuenta.ferol8.com",
+  "version": "1.0.29980398",
+  "author": {
+    "name": "Ferol8 Skills"
+  }
+}
